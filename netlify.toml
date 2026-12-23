@@ -1,5 +1,6 @@
 [build]
-  publish = "."
+  command = "mkdir -p public && cp index.html liza.jpg music.mp3 public/"
+  publish = "public"
   functions = "netlify/functions"
 
 [build.environment]
